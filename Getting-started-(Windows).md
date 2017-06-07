@@ -22,4 +22,4 @@ Now click Create bot account.
 
 Now, you should see a token in the middle, Click on "click to reveal" And Copy and paste that token into the config.json.
 
-6. Set the prefix for the bot, this will be the object the comes before your command, so, for example, if I set my prefix to =, my commands would be =ping and =help. 
+6. Set the prefix for the bot, this will be the object the comes before your command, so, for example, if I set my prefix to =, my commands would be =ping and =help. If I set it to $ my commands would be $ping and $help Etc.
