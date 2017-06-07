@@ -4,7 +4,7 @@
 
 3. Next, Install Notepad++ (This is required) [Here](https://notepad-plus-plus.org/download/v7.4.1.html) Make sure you pick the Notepad++ Installer 32-bit x86 version.
 
-4. After thats done, Open config.json, You should see
+4. After thats done, Open config.json, **Using Notepad++, NOT Regular old notepad** You should see
 `{
 "prefix":"",
 "token":"",
