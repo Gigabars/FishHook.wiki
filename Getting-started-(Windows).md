@@ -1,0 +1,25 @@
+1. Install Node.js [Here](https://nodejs.org/en/) Both versions work, although you might want to pick V 8.0.0 Because it is the latest.
+
+2. Install the bot Files, And unzip them to a new folder.
+
+3. Next, Install Notepad++ (This is required) [Here](https://notepad-plus-plus.org/download/v7.4.1.html) Make sure you pick the Notepad++ Installer 32-bit x86 version.
+
+4. After thats done, Open config.json, You should see
+`{
+"prefix":"",
+"token":"",
+"a1":"",
+"a2":"",
+"firstname":"",
+"secname":""
+}`
+
+5.Now go to [This link](https://discordapp.com/developers/applications/me) And make a bot account.
+
+Just click new app, after that, name your bot, give it a pfp and click Create app.
+
+Now click Create bot account.
+
+Now, you should see a token in the middle, Click on "click to reveal" And Copy and paste that token into the config.json.
+
+6. Set the prefix for the bot, this will be the object the comes before your command so, for example, if I set my prefix to =, my commands would be =ping and =help. 
