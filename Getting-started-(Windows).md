@@ -1,6 +1,6 @@
 1. Install Node.js [Here](https://nodejs.org/en/) Both versions work, although you might want to pick V 8.0.0 Because it is the latest.
 
-2. Install the bot Files, And unzip them to a new folder.
+2. Install the bot Files, And unzip them to a new folder. Make sure you unzip the node_modules to!
 
 3. Next, Install Notepad++ (This is required) [Here](https://notepad-plus-plus.org/download/v7.4.1.html) Make sure you pick the Notepad++ Installer 32-bit x86 version.
 
