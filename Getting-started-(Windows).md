@@ -22,7 +22,7 @@ Now click Create bot account.
 
 Now, you should see a token in the middle, Click on "click to reveal" And Copy and paste that token into the config.json.
 
-Next, 
+Next, go to this [link](https://discordapi.com/permissions.html) and paste the bots client ID in the box, **make sure it's the client ID.** And then click on the link, and invite the bot to the desired discord server.
 
 6. Set the prefix for the bot, this will be the object the comes before your command, so, for example, if I set my prefix to =, my commands would be =ping and =help. If I set it to $ my commands would be $ping and $help Etc.
 
